@@ -1,0 +1,4 @@
+interface:
+  display_name: "Talking-Head Overlay Animation"
+  short_description: "Generate HyperFrames transparent overlays for talking-head videos from SRT timing."
+  default_prompt: "Use my SRT subtitles and video resolution to generate a transparent HyperFrames overlay for my talking-head video. Do not composite the original video unless I explicitly ask for it."
